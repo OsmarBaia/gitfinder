@@ -1,21 +1,21 @@
 header{
-    position: absolute;
     width:  100%;
-    margin: 0 auto;
     height: 5rem;
-    left: 0px;
-    top:0px;
-
-    color: whitesmoke;
+    background-color: #2d333b;
+    border-bottom: 1px solid goldenrod;
+  
     text-align: center;
-    background-color: rgba(229, 229, 229, 0.2);
-
     padding: 1.25rem;
-    border-bottom: 1px solid dimgray;
+}
+header h1 {
+    color: whitesmoke;
+    font-family: 'Inter, Roboto, Arial';
+    margin: auto;
+
 }
 
 header h1 span{
-    font-weight: bold;
+    font-weight: bolder;
     color: goldenrod;
 }
 

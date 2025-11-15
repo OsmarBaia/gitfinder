@@ -1,0 +1,27 @@
+.button-container {
+    background-color: transparent;
+    border: 1px solid goldenrod;
+    border-radius: 20px;
+    height: 62px;
+    width: 80%;
+    cursor: pointer;
+    font-size: 20px;
+    color: whitesmoke;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+
+    max-width: 120px;
+}
+
+.button-container:hover {
+    background-color: #CCCCCC;
+    color: black;
+    transform: scale(1.02);
+}
+
+.button-container:active {
+    transform: scale(0.98);
+}

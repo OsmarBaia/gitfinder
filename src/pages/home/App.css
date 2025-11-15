@@ -1,0 +1,32 @@
+div .conteudo{
+    position: relative;
+    width: 100vw;
+    height: 100lvh;
+}
+
+div .background-logo{
+    position: absolute;
+    top: 5%;
+    right: 0;
+
+    height: 100lvh;
+    width: 100%;
+
+    background-image: url(../../assets/background_img.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: left center; 
+    background-size: auto 75%;
+    opacity: 0.05;
+    
+}
+
+div .campoDeBusca{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+
+    margin: 1rem;
+    padding: 1rem;
+    gap:1rem;
+}

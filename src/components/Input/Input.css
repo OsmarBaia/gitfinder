@@ -1,0 +1,19 @@
+.input-container {
+    border: 1px solid goldenrod;
+    border-radius: 22px;
+
+    min-width: 180px;
+    max-width: 360px;
+    height: 62px;
+    width: 80%;
+}
+
+.input-container input {
+    background: transparent;
+    border: 0;
+    width: 90%;
+    height: 100%;
+    padding: 0 20px;
+    color: #FFFFFF;
+    font-size: 20px;
+}
