@@ -42,3 +42,13 @@ h2{
     margin: 0.75rem;
     text-align: center;
 }
+
+p{
+    color: whitesmoke;
+    font-size: larger;
+    font-weight: bolder;
+}
+
+p .loading-feedback{
+    letter-spacing: 0.25rem;
+}
