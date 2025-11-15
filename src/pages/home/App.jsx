@@ -2,6 +2,7 @@ import './App.css'
 import Header from '../../components/Header/Header'
 import Input from '../../components/Input/Input'
 import Button from '../../components/Button/Button'
+import Profile from '../../components/Profile/Profile'
 
 function App() {
   return (
@@ -13,11 +14,10 @@ function App() {
           <Input></Input>
           <Button></Button>
         </div>
-        <div className='perfil'>
-          <img src="" alt="" />
-          <h3>Nome</h3>
-          <p>Descrição</p>
-        </div>
+        <hr/>
+        <Profile></Profile>
+        <hr/>
+        <h2>Repositórios</h2>
       </div>
     </>
   )

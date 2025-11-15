@@ -1,0 +1,46 @@
+.profile-container {
+    display: grid;
+    grid-template-areas: 
+        "photo name"
+        "photo username"
+        "photo description";
+    grid-template-columns: auto 1fr;
+    gap: 0.5rem;
+    color: whitesmoke;
+    padding: 1rem;
+    justify-items: flex-start;
+    align-content: flex-start ;
+    
+
+    width: 100%;
+    max-width: 524px;
+}
+
+.profile-photo {
+    grid-area: photo;
+    border: 1px solid goldenrod;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+}
+
+.profile-name {
+    grid-area: name;
+    font-weight: bold;
+    font-size: large;
+    margin: 0;
+}
+
+.profile-username {
+    grid-area: username;
+    opacity: 0.3;
+    font-weight: lighter;
+    margin: 0;
+}
+
+.profile-description {
+    grid-area: description;
+    font-weight: 400;
+    font-size: medium;
+    margin: 0;
+}
